@@ -1,0 +1,600 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    display: flex;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    background: #123458;
+    color: white;
+    padding: 30px 20px;
+}
+
+.brand {
+    padding-bottom: 25px;
+    border-bottom: 1px solid #ffffff33;
+}
+
+.brand h2 {
+    font-size: 26px;
+    color: #ffffff;
+}
+
+.brand p {
+    font-size: 13px;
+    color: #b8d4ef;
+    margin-top: 5px;
+}
+
+.sidebar nav {
+    margin-top: 25px;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #e2e8f0;
+    text-decoration: none;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.sidebar nav a:hover {
+    background: #2563eb;
+    color: white;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    margin-left: 250px;
+    padding: 35px;
+    width: calc(100% - 250px);
+}
+
+.header {
+    margin-bottom: 28px;
+}
+
+.header h1 {
+    font-size: 32px;
+    color: #123458;
+}
+
+.header p {
+    color: #64748b;
+    margin-top: 6px;
+}
+
+/* BUSY OR NOT */
+
+.busy-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 16px #0000000a;
+    margin-bottom: 25px;
+    border-left: 6px solid #2563eb;
+}
+
+.busy-card h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.status {
+    display: inline-block;
+    background: #e2e8f0;
+    color: #475569;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#status-description {
+    margin-top: 12px;
+    color: #64748b;
+}
+
+/* STATUS COLORS */
+
+.status.not-busy {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status.moderate {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.status.busy {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* SUMMARY CARDS */
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 35px;
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 4px 16px #0000000a;
+    border-top: 4px solid #2563eb;
+}
+
+.card h3 {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.card h2 {
+    font-size: 32px;
+    color: #123458;
+    margin-top: 10px;
+}
+
+/* MONITORING AREA */
+
+#monitoring h2 {
+    color: #123458;
+    margin-bottom: 18px;
+}
+
+.area-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.area-card {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 4px 16px #0000000a;
+}
+
+.area-card h3 {
+    color: #123458;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.area-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.area-card p {
+    color: #64748b;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        display: block;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .area-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =================================
+   CCTV LIVE PERPUSTAKAAN
+================================= */
+
+.cctv-section {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 18px;
+    margin-top: 30px;
+    box-shadow: 0 4px 16px #0000000a;
+}
+
+.cctv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.cctv-header h2 {
+    color: #123458;
+    font-size: 23px;
+    margin-bottom: 6px;
+}
+
+.cctv-header p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* LABEL LIVE */
+
+.cctv-badge {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* LAYAR CCTV */
+
+.cctv-screen {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #111827;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.cctv-screen video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* PLACEHOLDER CCTV */
+
+#cctvPlaceholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 20px;
+    pointer-events: none;
+}
+
+#cctvPlaceholder h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+#cctvPlaceholder p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* STATUS KONEKSI */
+
+#cctvStatus {
+    margin-top: 14px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* RESPONSIVE CCTV */
+
+@media (max-width: 768px) {
+
+    .cctv-section {
+        padding: 16px;
+    }
+
+    .cctv-header h2 {
+        font-size: 19px;
+    }
+
+    .cctv-header p {
+        font-size: 12px;
+    }
+
+    .cctv-badge {
+        padding: 7px 11px;
+        font-size: 11px;
+    }
+
+    .cctv-screen {
+        aspect-ratio: 16 / 9;
+    }
+}
+
+/* ==================================
+   SMART LIBRARY - DASHBOARD BARU
+================================== */
+
+/* KARTU PERSENTASE KAPASITAS */
+
+.occupancy-card,
+.ai-status-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 16px #0000000a;
+}
+
+.occupancy-card h3,
+.ai-status-card h3 {
+    color: #123458;
+    margin-bottom: 20px;
+    font-size: 19px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    color: #64748b;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.progress-info strong {
+    color: #123458;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 14px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#occupancy-progress {
+    width: 0%;
+    height: 100%;
+    background: #2563eb;
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+#kapasitas-info {
+    margin-top: 12px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* CCTV */
+
+.cctv-section {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 16px #0000000a;
+}
+
+.cctv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.cctv-header h2 {
+    color: #123458;
+    font-size: 23px;
+    margin-bottom: 6px;
+}
+
+.cctv-header p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.cctv-badge {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.cctv-screen {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #111827;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.cctv-screen video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+#cctvPlaceholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    pointer-events: none;
+}
+
+#cctvPlaceholder h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+#cctvPlaceholder p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+#cctvStatus {
+    margin-top: 14px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* STATUS AI */
+
+.ai-status-card p {
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .cctv-section,
+    .occupancy-card,
+    .ai-status-card {
+        padding: 16px;
+    }
+
+    .cctv-header h2 {
+        font-size: 19px;
+    }
+
+    .cctv-header p {
+        font-size: 12px;
+    }
+
+    .cctv-badge {
+        padding: 7px 11px;
+        font-size: 11px;
+    }
+
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    .cctv-header {
+        align-items: flex-start;
+    }
+
+/* VIDEO MONITORING */
+
+.video-monitoring {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 16px #0000000a;
+}
+
+.monitoring-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.monitoring-header h2 {
+    color: #123458;
+    margin-bottom: 6px;
+}
+
+.monitoring-header p,
+.video-caption {
+    color: #64748b;
+}
+
+.video-status {
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.video-monitoring video {
+    width: 100%;
+    max-height: 550px;
+    background: #111827;
+    border-radius: 12px;
+    display: block;
+    margin-bottom: 12px;
+    object-fit: contain;
+}
+
+.video-caption {
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+#analysis-status {
+    color: #64748b;
+    margin-top: 18px;
+}
+
+}

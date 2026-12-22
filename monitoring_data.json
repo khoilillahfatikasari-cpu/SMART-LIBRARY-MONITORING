@@ -1,0 +1,10 @@
+{
+    "kursi_terisi": 13,
+    "kursi_kosong": 23,
+    "jumlah_pengunjung": 10,
+    "okupansi": 36.1,
+    "status": "NOT BUSY",
+    "monitoring_active": false,
+    "monitoring_state": "SELESAI",
+    "waktu_update": "2026-12-21T23:33:51"
+}
